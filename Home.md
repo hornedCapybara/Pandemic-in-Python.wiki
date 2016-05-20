@@ -1,2 +1,2 @@
-Pandemic in Python
-[Test Plan]()
+# Pandemic in Python  
+[Design Plan](https://github.com/hornedCapybara/Pandemic-in-Python/wiki/Design-Plan)
